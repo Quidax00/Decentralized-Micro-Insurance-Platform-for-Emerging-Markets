@@ -5,9 +5,21 @@ authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+[contracts.insurance-pool]
+path = "contracts/insurance-pool.clar"
+epoch = "latest"
+
+[contracts.claims-management]
+path = "contracts/claims-management.clar"
+epoch = "latest"
+
+[contracts.governance]
+path = "contracts/governance.clar"
+epoch = "latest"
+
+[contracts.sbtc-integration]
+path = "contracts/sbtc-integration.clar"
+epoch = "latest"
 
 [repl.analysis]
 passes = ["check_checker"]
