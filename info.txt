@@ -1,0 +1,6 @@
+Decentralized-Micro-Insurance-Platform-for-Emerging-Markets
+Sector: Insurance/Finance
+
+Concept Overview: In many emerging markets, access to traditional insurance is limited or nonexistent. This platform enables the creation of decentralized, community-based insurance pools for risks like health emergencies, crop failure, or livestock loss. Community members contribute small, regular premiums to a collective pool, and can file claims that are verified and paid out from that pool.
+
+Stacks-Specific Implementation: Capital pools are formed using sBTC, allowing for cross-border contributions and creating a stable store of value that is resistant to local currency inflation. Clarity smart contracts manage the entire process: they collect premiums, hold the capital pool, and govern the claims process. Claim validation could be handled by a committee of elected community members who approve payouts via a multi-signature transaction. The use of sBTC provides a global, permissionless financial rail, making this model accessible to anyone with a smartphone.
